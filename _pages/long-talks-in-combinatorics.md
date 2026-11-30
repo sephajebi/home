@@ -610,7 +610,7 @@ removed.
 <div class="talk">
 
   <div>
-    <b>December 1</b>
+    <b>December 8</b>
   </div>
 
   <div>
