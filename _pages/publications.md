@@ -19,7 +19,7 @@ nav_order: 1
   Preprints
 </blockquote>
 
-<p class="bottom-one"> <li> <b>OPure pairs in perfect graphs</b>, <b><i class="ai ai-arxiv"></i>2027</b>
+<p class="bottom-one"> <li> <b>Pure pairs in perfect graphs</b>, <b><i class="ai ai-arxiv"></i>2027</b>
 </p>
 
 <p class="bottom-one"> <li> <b>Obstructions to bounded path-alpha</b>, <b><i class="ai ai-arxiv"></i>2026</b>
