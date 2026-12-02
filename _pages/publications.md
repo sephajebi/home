@@ -19,10 +19,6 @@ nav_order: 1
   Preprints
 </blockquote>
 
-<p class="bottom-one"> <li> <b>Pure pairs in perfect graphs</b>, <b><i class="ai ai-arxiv"></i>2027</b>
-
-<p class="bottom-one"> <li> <b>Obstructions to bounded path-alpha</b>, <b><i class="ai ai-arxiv"></i>2026</b>
-
 <p class="bottom-one"> <li> <b>Lexicographic amplification for directed hypergraphs</b>, <b><i class="ai ai-arxiv"></i>2026</b>
 
 <p class="bottom-one"> <li> <b>Off-diagonal Ramsey numbers of 3-graphs</b>, <b><a href="https://arxiv.org/abs/2610.32644" style="white-space: nowrap;"><i class="ai ai-arxiv"></i>2026</a></b><br/>
