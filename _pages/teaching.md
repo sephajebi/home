@@ -12,6 +12,7 @@ nav_order: 3
 <span style="font-size: 80%;">➤</span> University of Toronto (2026--)<br/>
 
 * <b>MATH 344 Introduction to Combinatorics</b> (Fall 2026)
+<a href="{{ 'MAT_344_Lecture_Notes.pdf' | prepend: 'assets/pdf/' | relative_url}}" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf"></i> <b>Notes<b/> <a>
 <br/>
 
 <span style="font-size: 80%;">➤</span> University of Waterloo (2024--2026)<br/>
