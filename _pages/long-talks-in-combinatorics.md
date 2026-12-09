@@ -641,7 +641,7 @@ Wednesdays at 10:00 a.m. ET, February 3 to March 31.
   <div>
     <div class="speaker">
       <i class="fa-solid fa-user"></i>
-      <span class="speaker-text"><b>Speaker:</b> <b><a href="https://sites.google.com/view/draganic">Dan Kráľ </a></b> (Leipzig University)</span>
+      <span class="speaker-text"><b>Speaker:</b> <b><a href="https://www.ucw.cz/~kral/index.html.en">Dan Kráľ</a></b> (Leipzig University)</span>
     </div>
       <div style="height: 3px;"></div>
     <div class="title">
