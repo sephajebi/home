@@ -232,12 +232,453 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
 
 <div style="width: 100%; text-align: justify; margin-bottom:0.8em">
-<b>Schedule:</b> The seminar will run in rounds of 8-10 talks, for as long as speakers and audiences can be found. The schedule for Round 1 is below.
+<b>Schedule:</b> The seminar will run in rounds of 8-10 talks, for as long as speakers and audiences can be found. The schedule for Round 2 is below (as well as information regarding Round 1).
 </div>
 
 <div style="width: 100%; text-align: justify; margin-bottom:3em">
 <b>Mailing list:</b> Announcements and Zoom information for the talks are sent to the seminar's mailing list. To join the list, please email <b><a href="mailto:sepehr.hajebi@utoronto.ca">this</a></b> address.
 </div>
+
+
+<blockquote>
+Round 2 (2027)
+</blockquote>
+
+<div style="height: -3px;"></div>
+
+Wednesdays at 10:00 a.m. ET, February 3 to March 31.
+<div style="height: 30px;"></div>
+
+<div class="talk">
+  <div>
+    <b>February 3</b>
+  </div>
+
+  <div>
+    <div class="speaker">
+      <i class="fa-solid fa-user"></i>
+      <span class="speaker-text"><b>Speaker:</b> <b><a href="https://sites.google.com/view/istvantomon/home?pli=1&authuser=0">István Tomon</a></b> (Umeå University)</span>
+    </div>
+      <div style="height: 3px;"></div>
+    <div class="title">
+      <i class="fa-solid fa-tag"></i>
+      <span class="talk-title"><b>Title:</b> TBA</span>
+    </div>
+    <div style="height: 3px;"></div>
+    <details class="abstract">
+      <summary>
+        <i class="fa-regular fa-file-lines"></i><span><b>Abstract</b></span>
+      </summary>
+      <div class="abstract-text">
+       TBA
+      </div>
+    </details>
+    <div style="height: 3px;"></div>
+    <details class="recording">
+      <summary>
+        <i class="fa-brands fa-youtube"></i><span><b>Recording</b></span>
+      </summary>
+      TBA
+      <!--<div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/S2-xMVt9Ppo"
+          title="YouTube video player"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>-->
+    </details>
+  </div>
+</div>
+<div style="height: 10px;"></div>
+
+
+
+
+<div class="talk">
+  <div>
+    <b>February 10</b>
+  </div>
+
+  <div>
+    <div class="speaker">
+      <i class="fa-solid fa-user"></i>
+      <span class="speaker-text"><b>Speaker:</b> <b><a href="https://agelos.neocities.org">Agelos Georgakopoulos</a></b> (University of Warwick)</span>
+    </div>
+      <div style="height: 3px;"></div>
+    <div class="title">
+      <i class="fa-solid fa-tag"></i>
+      <span class="talk-title"><b>Title:</b> TBA</span>
+    </div>
+    <div style="height: 3px;"></div>
+    <details class="abstract">
+      <summary>
+        <i class="fa-regular fa-file-lines"></i><span><b>Abstract</b></span>
+      </summary>
+      <div class="abstract-text">
+       TBA
+      </div>
+    </details>
+    <div style="height: 3px;"></div>
+    <details class="recording">
+      <summary>
+        <i class="fa-brands fa-youtube"></i><span><b>Recording</b></span>
+      </summary>
+      TBA
+      <!--<div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/S2-xMVt9Ppo"
+          title="YouTube video player"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>-->
+    </details>
+  </div>
+</div>
+<div style="height: 10px;"></div>
+
+
+
+
+
+<div class="talk">
+  <div>
+    <b>February 17</b>
+  </div>
+
+  <div>
+    <div class="speaker">
+      <i class="fa-solid fa-user"></i>
+      <span class="speaker-text"><b>Speaker:</b> <b><a href="https://www.lianayepremyan.com">Liana Yepremyan</a></b> (Emory University)</span>
+    </div>
+      <div style="height: 3px;"></div>
+    <div class="title">
+      <i class="fa-solid fa-tag"></i>
+      <span class="talk-title"><b>Title:</b> TBA</span>
+    </div>
+    <div style="height: 3px;"></div>
+    <details class="abstract">
+      <summary>
+        <i class="fa-regular fa-file-lines"></i><span><b>Abstract</b></span>
+      </summary>
+      <div class="abstract-text">
+       TBA
+      </div>
+    </details>
+    <div style="height: 3px;"></div>
+    <details class="recording">
+      <summary>
+        <i class="fa-brands fa-youtube"></i><span><b>Recording</b></span>
+      </summary>
+      TBA
+      <!--<div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/S2-xMVt9Ppo"
+          title="YouTube video player"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>-->
+    </details>
+  </div>
+</div>
+<div style="height: 10px;"></div>
+
+
+
+
+
+<div class="talk">
+  <div>
+    <b>February 24</b>
+  </div>
+
+  <div>
+    <div class="speaker">
+      <i class="fa-solid fa-user"></i>
+      <span class="speaker-text"><b>Speaker:</b> <b><a href="https://sites.google.com/view/raphael-mario-steiner/">Raphael Steiner</a></b> (ETH Zürich)</span>
+    </div>
+      <div style="height: 3px;"></div>
+    <div class="title">
+      <i class="fa-solid fa-tag"></i>
+      <span class="talk-title"><b>Title:</b> TBA</span>
+    </div>
+    <div style="height: 3px;"></div>
+    <details class="abstract">
+      <summary>
+        <i class="fa-regular fa-file-lines"></i><span><b>Abstract</b></span>
+      </summary>
+      <div class="abstract-text">
+       TBA
+      </div>
+    </details>
+    <div style="height: 3px;"></div>
+    <details class="recording">
+      <summary>
+        <i class="fa-brands fa-youtube"></i><span><b>Recording</b></span>
+      </summary>
+      TBA
+      <!--<div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/S2-xMVt9Ppo"
+          title="YouTube video player"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>-->
+    </details>
+  </div>
+</div>
+<div style="height: 10px;"></div>
+
+
+
+
+
+<div class="talk">
+  <div>
+    <b>March 3</b>
+  </div>
+
+  <div>
+    <div class="speaker">
+      <i class="fa-solid fa-user"></i>
+      <span class="speaker-text"><b>Speaker:</b> <b><a href="https://www.sfu.ca/~mohar/">Bojan Mohar</a></b> (Simon Fraser University)</span>
+    </div>
+      <div style="height: 3px;"></div>
+    <div class="title">
+      <i class="fa-solid fa-tag"></i>
+      <span class="talk-title"><b>Title:</b> TBA</span>
+    </div>
+    <div style="height: 3px;"></div>
+    <details class="abstract">
+      <summary>
+        <i class="fa-regular fa-file-lines"></i><span><b>Abstract</b></span>
+      </summary>
+      <div class="abstract-text">
+       TBA
+      </div>
+    </details>
+    <div style="height: 3px;"></div>
+    <details class="recording">
+      <summary>
+        <i class="fa-brands fa-youtube"></i><span><b>Recording</b></span>
+      </summary>
+      TBA
+      <!--<div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/S2-xMVt9Ppo"
+          title="YouTube video player"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>-->
+    </details>
+  </div>
+</div>
+<div style="height: 10px;"></div>
+
+
+
+
+
+<div class="talk">
+  <div>
+    <b>March 10</b>
+  </div>
+
+  <div>
+    <div class="speaker">
+      <i class="fa-solid fa-user"></i>
+      <span class="speaker-text"><b>Speaker:</b> TBA</span>
+    </div>
+      <div style="height: 3px;"></div>
+    <div class="title">
+      <i class="fa-solid fa-tag"></i>
+      <span class="talk-title"><b>Title:</b> TBA</span>
+    </div>
+    <div style="height: 3px;"></div>
+    <details class="abstract">
+      <summary>
+        <i class="fa-regular fa-file-lines"></i><span><b>Abstract</b></span>
+      </summary>
+      <div class="abstract-text">
+       TBA
+      </div>
+    </details>
+    <div style="height: 3px;"></div>
+    <details class="recording">
+      <summary>
+        <i class="fa-brands fa-youtube"></i><span><b>Recording</b></span>
+      </summary>
+      TBA
+      <!--<div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/S2-xMVt9Ppo"
+          title="YouTube video player"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>-->
+    </details>
+  </div>
+</div>
+<div style="height: 10px;"></div>
+
+
+
+
+<div class="talk">
+  <div>
+    <b>March 17</b>
+  </div>
+
+  <div>
+    <div class="speaker">
+      <i class="fa-solid fa-user"></i>
+      <span class="speaker-text"><b>Speaker:</b> <b><a href="https://www.math.sinica.edu.tw/members/ceb857fa-f0f7-438d-942d-f6d8bd0e6029?page_id=16">Bruce Reed</a></b> (Academia Sinica)</span>
+    </div>
+      <div style="height: 3px;"></div>
+    <div class="title">
+      <i class="fa-solid fa-tag"></i>
+      <span class="talk-title"><b>Title:</b> TBA</span>
+    </div>
+    <div style="height: 3px;"></div>
+    <details class="abstract">
+      <summary>
+        <i class="fa-regular fa-file-lines"></i><span><b>Abstract</b></span>
+      </summary>
+      <div class="abstract-text">
+       TBA
+      </div>
+    </details>
+    <div style="height: 3px;"></div>
+    <details class="recording">
+      <summary>
+        <i class="fa-brands fa-youtube"></i><span><b>Recording</b></span>
+      </summary>
+      TBA
+      <!--<div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/S2-xMVt9Ppo"
+          title="YouTube video player"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>-->
+    </details>
+  </div>
+</div>
+<div style="height: 10px;"></div>
+
+
+
+
+
+
+<div class="talk">
+  <div>
+    <b>March 24</b>
+  </div>
+
+  <div>
+    <div class="speaker">
+      <i class="fa-solid fa-user"></i>
+      <span class="speaker-text"><b>Speaker:</b> <b><a href="https://sites.google.com/view/draganic">Nemanja Draganić</a></b> (Bocconi University)</span>
+    </div>
+      <div style="height: 3px;"></div>
+    <div class="title">
+      <i class="fa-solid fa-tag"></i>
+      <span class="talk-title"><b>Title:</b> TBA</span>
+    </div>
+    <div style="height: 3px;"></div>
+    <details class="abstract">
+      <summary>
+        <i class="fa-regular fa-file-lines"></i><span><b>Abstract</b></span>
+      </summary>
+      <div class="abstract-text">
+       TBA
+      </div>
+    </details>
+    <div style="height: 3px;"></div>
+    <details class="recording">
+      <summary>
+        <i class="fa-brands fa-youtube"></i><span><b>Recording</b></span>
+      </summary>
+      TBA
+      <!--<div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/S2-xMVt9Ppo"
+          title="YouTube video player"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>-->
+    </details>
+  </div>
+</div>
+<div style="height: 10px;"></div>
+
+
+
+
+
+
+<div class="talk">
+  <div>
+    <b>March 31</b>
+  </div>
+
+  <div>
+    <div class="speaker">
+      <i class="fa-solid fa-user"></i>
+      <span class="speaker-text"><b>Speaker:</b> <b><a href="https://sites.google.com/view/draganic">Dan Kráľ </a></b> (Leipzig University)</span>
+    </div>
+      <div style="height: 3px;"></div>
+    <div class="title">
+      <i class="fa-solid fa-tag"></i>
+      <span class="talk-title"><b>Title:</b> TBA</span>
+    </div>
+    <div style="height: 3px;"></div>
+    <details class="abstract">
+      <summary>
+        <i class="fa-regular fa-file-lines"></i><span><b>Abstract</b></span>
+      </summary>
+      <div class="abstract-text">
+       TBA
+      </div>
+    </details>
+    <div style="height: 3px;"></div>
+    <details class="recording">
+      <summary>
+        <i class="fa-brands fa-youtube"></i><span><b>Recording</b></span>
+      </summary>
+      TBA
+      <!--<div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/S2-xMVt9Ppo"
+          title="YouTube video player"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>-->
+    </details>
+  </div>
+</div>
+<div style="height: 10px;"></div>
+
+
+
 
 
 <blockquote>
