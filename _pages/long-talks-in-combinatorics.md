@@ -442,13 +442,62 @@ Wednesdays at 10:00 a.m. ET, February 3 to March 31 (except March 3).
 
 <div class="talk">
   <div>
-    <b>March 10</b>
+    <b>March 3</b>
   </div>
 
   <div>
     <div class="speaker">
       <i class="fa-solid fa-user"></i>
       <span class="speaker-text"><b>Speaker:</b> <b><a href="https://www.sfu.ca/~mohar/">Bojan Mohar</a></b> (Simon Fraser University)</span>
+    </div>
+      <div style="height: 3px;"></div>
+    <div class="title">
+      <i class="fa-solid fa-tag"></i>
+      <span class="talk-title"><b>Title:</b> TBA</span>
+    </div>
+    <div style="height: 3px;"></div>
+    <details class="abstract">
+      <summary>
+        <i class="fa-regular fa-file-lines"></i><span><b>Abstract</b></span>
+      </summary>
+      <div class="abstract-text">
+       TBA
+      </div>
+    </details>
+    <div style="height: 3px;"></div>
+    <details class="recording">
+      <summary>
+        <i class="fa-brands fa-youtube"></i><span><b>Recording</b></span>
+      </summary>
+      TBA
+      <!--<div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/S2-xMVt9Ppo"
+          title="YouTube video player"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>-->
+    </details>
+  </div>
+</div>
+<div style="height: 10px;"></div>
+
+
+
+
+
+
+<div class="talk">
+  <div>
+    <b>March 10</b>
+  </div>
+
+  <div>
+    <div class="speaker">
+      <i class="fa-solid fa-user"></i>
+      <span class="speaker-text"><b>Speaker:</b> <b><a href="https://wigderson.ista.ac.at">Yuval Wigderson</a></b> (ISTA)</span>
     </div>
       <div style="height: 3px;"></div>
     <div class="title">
