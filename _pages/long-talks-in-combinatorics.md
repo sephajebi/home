@@ -246,7 +246,7 @@ Round 2 (2027)
 
 <div style="height: -3px;"></div>
 
-Wednesdays at 10:00 a.m. ET, February 3 to March 31 (except March 3).
+Wednesdays at 10:00 a.m. ET, February 3 to March 31.
 <div style="height: 30px;"></div>
 
 <div class="talk">
