@@ -19,6 +19,8 @@ nav_order: 1
   Preprints
 </blockquote>
 
+<p class="bottom-one"> <li> <b>Boundary classes of unbounded treewidth</b>, <b>2026</b>
+
 <p class="bottom-one"> <li> <b>Lexicographic amplification for directed hypergraphs</b>, <b><a href="https://arxiv.org/abs/2612.06264" style="white-space: nowrap;">
   <i class="ai ai-arxiv"></i>2026</a></b>
 
