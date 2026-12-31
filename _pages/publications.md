@@ -59,10 +59,10 @@ with T. Abrishami, B. Alecu, M. Chudnovsky, S. Spirkl.</li> </p>
   Journal publications
 </blockquote>
 
-<p class="bottom-one"> <li> <a href='https://arxiv.org/abs/2510.19120'><b>Polynomial bounds for pathwidth</b></a><br/>
+<p class="bottom-one"> <li> <a href='https://arxiv.org/abs/2510.19120'>Polynomial bounds for pathwidth</a><br/>
 <b>Journal of Combinatorial Theory, Series B (2027 -- accepted)</b>.</li> </p>
 
-<p class="bottom-one"> <li> <a href='https://arxiv.org/abs/2402.14211'><b>Induced subgraphs and tree decompositions XV. Even-hole-free graphs with bounded clique number have logarithmic treewidth</b></a><br/>
+<p class="bottom-one"> <li> <a href='https://arxiv.org/abs/2402.14211'>Induced subgraphs and tree decompositions XV. Even-hole-free graphs with bounded clique number have logarithmic treewidth</a><br/>
 <b>Transactions of the American Mathematical Society (2027 -- to appear)</b>, with M. Chudnovsky, P. Gartland, D. Lokshtanov, S. Spirkl.</li> </p>
 
 <p class="bottom-one"> <li> <b>Induced subgraphs and tree decompositions XVIII. Obstructions to bounded pathwidth</b><br/>
