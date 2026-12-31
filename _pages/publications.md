@@ -152,7 +152,7 @@ with T. Abrishami, B. Alecu, M. Chudnovsky, S. Spirkl.</li> </p>
   PhD thesis
 </blockquote>
 
-<p class="bottom-one"> <li><a href='https://uwspace.uwaterloo.ca/items/0ff1e564-5de5-48bd-9ffc-58bd5950c99b'><b>Foreshadowing the Grid Theorem for induced subgraphs</b></a>, <i class="fa-solid fa-graduation-cap"></i> University of Waterloo (2024).</li> </p>
+<p class="bottom-one"> <li><a href='https://uwspace.uwaterloo.ca/items/0ff1e564-5de5-48bd-9ffc-58bd5950c99b'><b>Foreshadowing the Grid Theorem for induced subgraphs</b></a>, <i class="fa-solid fa-graduation-cap"></i> <b>University of Waterloo (2024)</b>.</li> </p>
 
 <script>
   const list = document.querySelector("ol[reversed]");
