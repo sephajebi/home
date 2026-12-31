@@ -19,7 +19,8 @@ nav_order: 1
   Preprints
 </blockquote>
 
-<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2612.32517'>Boundary classes of unbounded treewidth</a></b><br/>.
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2612.32517'>Boundary classes of unbounded treewidth</a></b>.
+  
 <p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2612.06264'>Lexicographic amplification for directed hypergraphs</a></b>.
 
 <p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2610.32644'>Off-diagonal Ramsey numbers of 3-graphs</a></b><br/>
