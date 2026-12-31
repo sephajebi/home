@@ -50,7 +50,7 @@ with M. Chudnovsky, P. Gartland, D. Lokshtanov, S. Spirkl.<br/>
 <p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2309.04390'>Induced subgraphs and tree decompositions XI. Local structure in even-hole-free graphs of large treewidth</a></b><br/>
 with B. Alecu, M. Chudnovsky, S. Spirkl.</li> </p>
 
-<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2307.13684'>Induced subgraphs and tree decompositions X. Towards logarithmic treewidth for even-hole-free graphs</a></b><br/>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2307.13684'>Induced subgraphs and tree decompositions X. Towards logarithmic treewidth for even-hole-free graphs</a></b>,
 with T. Abrishami, B. Alecu, M. Chudnovsky, S. Spirkl.</li> </p>
 
 <blockquote>
