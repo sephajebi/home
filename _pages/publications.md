@@ -63,7 +63,7 @@ with T. Abrishami, B. Alecu, M. Chudnovsky, S. Spirkl.</li> </p>
 <b>Transactions of the American Mathematical Society (2027 -- to appear)</b>, with M. Chudnovsky, P. Gartland, D. Lokshtanov, S. Spirkl.</li> </p>
 
 <p class="bottom-one"> <li> <a href='https://arxiv.org/abs/2510.19120'><b>Polynomial bounds for pathwidth</b></a><br/>
-<b>Journal of Combinatorial Theory, Series B (2027 -- to appear)</b>.</li> </p>
+<b><i class="ai ai-open-access"></i> Journal of Combinatorial Theory, Series B (2027 -- to appear)</b>.</li> </p>
 
 <p class="bottom-one"> <li> <a href='https://www.advancesincombinatorics.com/article/165933-induced-subgraphs-and-tree-decompositions-xviii-obstructions-to-bounded-pathwidth'><b>Induced subgraphs and tree decompositions XVIII. Obstructions to bounded pathwidth</b></a><br/>
 <b><i class="ai ai-open-access"></i> Advances in Combinatorics (2026)</b>, with M. Chudnovsky, S. Spirkl.</li> </p>
