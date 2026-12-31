@@ -47,7 +47,7 @@ with M. Chudnovsky, S. Spirkl.</li> </p>
 
 <p class="bottom-one"> <li> <b>Tree independence number IV. Even-hole-free graphs</b>, <b><a href="https://arxiv.org/abs/2407.08927" style="white-space: nowrap;"><i class="ai ai-arxiv"></i>2024</a></b><br/>
 with M. Chudnovsky, P. Gartland, D. Lokshtanov, S. Spirkl.<br/>
-• Conference version appeared in <b><a href='https://epubs.siam.org/doi/10.1137/1.9781611978322.151'>SODA 2025</a></b>.</li> </p>
+• <b><a href='https://epubs.siam.org/doi/10.1137/1.9781611978322.151'>Conference version</a></b> appeared in <b>SODA 2025</b>.</li> </p>
 
 <p class="bottom-one"> <li> <b>Induced subgraphs and tree decompositions XI. Local structure in even-hole-free graphs of large treewidth</b>, <b><a href="https://arxiv.org/abs/2309.04390" style="white-space: nowrap;"><i class="ai ai-arxiv"></i>2023</a></b><br/>
 with B. Alecu, M. Chudnovsky, S. Spirkl.</li> </p>
@@ -59,11 +59,11 @@ with T. Abrishami, B. Alecu, M. Chudnovsky, S. Spirkl.</li> </p>
   Journal publications
 </blockquote>
 
-<p class="bottom-one"> <li> <a href='https://arxiv.org/abs/2510.19120'><b>Polynomial bounds for pathwidth</b></a><br/>
-<b>Journal of Combinatorial Theory, Series B (2027 -- accepted)</b>.</li> </p>
-
 <p class="bottom-one"> <li> <a href='https://arxiv.org/abs/2402.14211'><b>Induced subgraphs and tree decompositions XV. Even-hole-free graphs with bounded clique number have logarithmic treewidth</b></a><br/>
 <b>Transactions of the American Mathematical Society (2027 -- to appear)</b>, with M. Chudnovsky, P. Gartland, D. Lokshtanov, S. Spirkl.</li> </p>
+
+<p class="bottom-one"> <li> <a href='https://arxiv.org/abs/2510.19120'><b>Polynomial bounds for pathwidth</b></a><br/>
+<b>Journal of Combinatorial Theory, Series B (2027 -- to appear)</b>.</li> </p>
 
 <p class="bottom-one"> <li> <a href='https://www.advancesincombinatorics.com/article/165933-induced-subgraphs-and-tree-decompositions-xviii-obstructions-to-bounded-pathwidth'><b>Induced subgraphs and tree decompositions XVIII. Obstructions to bounded pathwidth</b></a><br/>
 <b><i class="ai ai-open-access"></i> Advances in Combinatorics (2026)</b>, with M. Chudnovsky, S. Spirkl.</li> </p>
@@ -154,7 +154,7 @@ with T. Abrishami, B. Alecu, M. Chudnovsky, S. Spirkl.</li> </p>
   PhD thesis
 </blockquote>
 
-<p class="bottom-one"> <li><b>Foreshadowing the Grid Theorem for induced subgraphs</b>, <a href='https://uwspace.uwaterloo.ca/items/0ff1e564-5de5-48bd-9ffc-58bd5950c99b'><b><i class="fa-solid fa-graduation-cap"></i> University of Waterloo (2024)</b></a>.</li> </p>
+<p class="bottom-one"> <li><a href='https://uwspace.uwaterloo.ca/items/0ff1e564-5de5-48bd-9ffc-58bd5950c99b'><b>Foreshadowing the Grid Theorem for induced subgraphs</b></a>, <i class="fa-solid fa-graduation-cap"></i> <b>University of Waterloo (2024)</b>.</li> </p>
 
 <script>
   const list = document.querySelector("ol[reversed]");
