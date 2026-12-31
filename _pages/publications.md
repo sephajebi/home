@@ -19,41 +19,39 @@ nav_order: 1
   Preprints
 </blockquote>
 
-<p class="bottom-one"> <li> <b>Boundary classes of unbounded treewidth</b>, <b><a href="https://arxiv.org/abs/2612.32517" style="white-space: nowrap;">
-  <i class="ai ai-arxiv"></i>2026</a></b>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2612.32517'>Boundary classes of unbounded treewidth</a></b> (2026).
 
-<p class="bottom-one"> <li> <b>Lexicographic amplification for directed hypergraphs</b>, <b><a href="https://arxiv.org/abs/2612.06264" style="white-space: nowrap;">
-  <i class="ai ai-arxiv"></i>2026</a></b>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2612.06264'>Lexicographic amplification for directed hypergraphs</a></b> (2026).
 
-<p class="bottom-one"> <li> <b>Off-diagonal Ramsey numbers of 3-graphs</b>, <b><a href="https://arxiv.org/abs/2610.32644" style="white-space: nowrap;"><i class="ai ai-arxiv"></i>2026</a></b><br/>
-with L. Gishboliner, X. Li.</li> </p>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2610.32644'>Off-diagonal Ramsey numbers of 3-graphs</a></b><br/>
+with L. Gishboliner and X. Li (2026). </li> </p>
 
-<p class="bottom-one"> <li> <b>Cographs in chordal graphs</b>, <b><a href="https://arxiv.org/abs/2610.30299" style="white-space: nowrap;"><i class="ai ai-arxiv"></i>2026</a></b></li> </p>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2610.30299'>Cographs in chordal graphs</a></b> (2026).</li> </p>
 
-<p class="bottom-one"> <li> <b>Forcing monochromatic induced subgraphs</b>, <b><a href="https://arxiv.org/abs/2606.24695" style="white-space: nowrap;"><i class="ai ai-arxiv"></i>2026</a></b><br/>
-with S. Spirkl.</li> </p>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2606.24695'>Forcing monochromatic induced subgraphs</a></b><br/>
+with S. Spirkl (2026).</li> </p>
 
-<p class="bottom-one"> <li> <b>Asymmetric induced saturation</b>, <b><a href="https://arxiv.org/abs/2606.24763" style="white-space: nowrap;"><i class="ai ai-arxiv"></i>2026</a></b><br/>
-with X. Fan, Sahab Hajebi, S. Spirkl.</li> </p>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2606.24763'>Asymmetric induced saturation</a></b><br/>
+with X. Fan, Sahab Hajebi, and S. Spirkl (2026).</li> </p>
 
-<p class="bottom-one"> <li> <b>Tree-alpha and excluding finitely many graphs</b>, <b><a href="https://arxiv.org/abs/2605.01223" style="white-space: nowrap;"><i class="ai ai-arxiv"></i>2026</a></b><br/>
-with S. Spirkl.</li> </p>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2605.01223'>Tree-alpha and excluding finitely many graphs</a></b><br/>
+with S. Spirkl (2026).</li> </p>
 
-<p class="bottom-one"> <li> <b>Halfway to induced saturation for even cycles</b>, <b><a href="https://arxiv.org/abs/2505.24100" style="white-space: nowrap;"><i class="ai ai-arxiv"></i>2025</a></b><br/>
-with X. Fan, Sahab Hajebi, S. Spirkl.</li> </p>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2505.24100'>Halfway to induced saturation for even cycles</a></b><br/>
+with X. Fan, Sahab Hajebi, and S. Spirkl (2025).</li> </p>
 
-<p class="bottom-one"> <li> <b>Induced subgraphs and tree decompositions XVII. Anticomplete sets of large treewidth</b>, <b><a href="https://arxiv.org/abs/2411.11842" style="white-space: nowrap;"><i class="ai ai-arxiv"></i>2024</a></b><br/>
-with M. Chudnovsky, S. Spirkl.</li> </p>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2411.11842'>Induced subgraphs and tree decompositions XVII. Anticomplete sets of large treewidth</a></b><br/>
+with M. Chudnovsky and S. Spirkl (2024).</li> </p>
 
-<p class="bottom-one"> <li> <b>Tree independence number IV. Even-hole-free graphs</b>, <b><a href="https://arxiv.org/abs/2407.08927" style="white-space: nowrap;"><i class="ai ai-arxiv"></i>2024</a></b><br/>
-with M. Chudnovsky, P. Gartland, D. Lokshtanov, S. Spirkl.<br/>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2407.08927'>Tree independence number IV. Even-hole-free graphs</a></b><br/>
+with M. Chudnovsky, P. Gartland, D. Lokshtanov, and S. Spirkl (2024).<br/>
 • <b><a href='https://epubs.siam.org/doi/10.1137/1.9781611978322.151'>Conference version</a></b> appeared in <b>SODA 2025</b>.</li> </p>
 
-<p class="bottom-one"> <li> <b>Induced subgraphs and tree decompositions XI. Local structure in even-hole-free graphs of large treewidth</b>, <b><a href="https://arxiv.org/abs/2309.04390" style="white-space: nowrap;"><i class="ai ai-arxiv"></i>2023</a></b><br/>
-with B. Alecu, M. Chudnovsky, S. Spirkl.</li> </p>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2309.04390'>Induced subgraphs and tree decompositions XI. Local structure in even-hole-free graphs of large treewidth</a></b><br/>
+with B. Alecu, M. Chudnovsky, and S. Spirkl (2023).</li> </p>
 
-<p class="bottom-one"> <li> <b>Induced subgraphs and tree decompositions X. Towards logarithmic treewidth for even-hole-free graphs</b>, <b><a href="https://arxiv.org/abs/2307.13684" style="white-space: nowrap;"><i class="ai ai-arxiv"></i>2023</a></b><br/>
-with T. Abrishami, B. Alecu, M. Chudnovsky, S. Spirkl.</li> </p>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2307.13684'>Induced subgraphs and tree decompositions X. Towards logarithmic treewidth for even-hole-free graphs</a></b><br/>
+with T. Abrishami, B. Alecu, M. Chudnovsky, and S. Spirkl (2023).</li> </p>
 
 <blockquote>
   Journal publications
