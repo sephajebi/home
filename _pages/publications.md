@@ -23,35 +23,35 @@ nav_order: 1
   
 <p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2612.06264'>Lexicographic amplification for directed hypergraphs</a></b>.
 
-<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2610.32644'>Off-diagonal Ramsey numbers of 3-graphs</a></b>,
-with L. Gishboliner, X. Li. </li> </p>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2610.32644'>Off-diagonal Ramsey numbers of 3-graphs</a></b>,<br/>
+  with L. Gishboliner, X. Li. </li> </p>
 
 <p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2610.30299'>Cographs in chordal graphs</a></b>.</li> </p>
 
-<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2606.24695'>Forcing monochromatic induced subgraphs</a></b>,
-with S. Spirkl.</li> </p>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2606.24695'>Forcing monochromatic induced subgraphs</a></b>,<br/>
+  with S. Spirkl.</li> </p>
 
-<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2606.24763'>Asymmetric induced saturation</a></b>,
-with X. Fan, Sahab Hajebi, S. Spirkl.</li> </p>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2606.24763'>Asymmetric induced saturation</a></b>,<br/>
+  with X. Fan, Sahab Hajebi, S. Spirkl.</li> </p>
 
-<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2605.01223'>Tree-alpha and excluding finitely many graphs</a></b>,
-with S. Spirkl.</li> </p>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2605.01223'>Tree-alpha and excluding finitely many graphs</a></b>,<br/>
+  with S. Spirkl.</li> </p>
 
-<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2505.24100'>Halfway to induced saturation for even cycles</a></b>,
-with X. Fan, Sahab Hajebi, S. Spirkl.</li> </p>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2505.24100'>Halfway to induced saturation for even cycles</a></b>,<br/>
+  with X. Fan, Sahab Hajebi, S. Spirkl.</li> </p>
 
-<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2411.11842'>Induced subgraphs and tree decompositions XVII. Anticomplete sets of large treewidth</a></b>,
-with M. Chudnovsky, S. Spirkl.</li> </p>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2411.11842'>Induced subgraphs and tree decompositions XVII. Anticomplete sets of large treewidth</a></b>,<br/>
+  with M. Chudnovsky, S. Spirkl.</li> </p>
 
-<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2407.08927'>Tree independence number IV. Even-hole-free graphs</a></b>,
-with M. Chudnovsky, P. Gartland, D. Lokshtanov, S. Spirkl.<br/>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2407.08927'>Tree independence number IV. Even-hole-free graphs</a></b>,<br/>
+  with M. Chudnovsky, P. Gartland, D. Lokshtanov, S. Spirkl.<br/>
 • <b><a href='https://epubs.siam.org/doi/10.1137/1.9781611978322.151'>Conference version</a></b> appeared in <b>SODA 2025</b>.</li> </p>
 
-<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2309.04390'>Induced subgraphs and tree decompositions XI. Local structure in even-hole-free graphs of large treewidth</a></b>,
-with B. Alecu, M. Chudnovsky, S. Spirkl.</li> </p>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2309.04390'>Induced subgraphs and tree decompositions XI. Local structure in even-hole-free graphs of large treewidth</a></b>,<br/>
+  with B. Alecu, M. Chudnovsky, S. Spirkl.</li> </p>
 
-<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2307.13684'>Induced subgraphs and tree decompositions X. Towards logarithmic treewidth for even-hole-free graphs</a></b>,
-with T. Abrishami, B. Alecu, M. Chudnovsky, S. Spirkl.</li> </p>
+<p class="bottom-one"> <li> <b><a href='https://arxiv.org/abs/2307.13684'>Induced subgraphs and tree decompositions X. Towards logarithmic treewidth for even-hole-free graphs</a></b>,<br/>
+  with T. Abrishami, B. Alecu, M. Chudnovsky, S. Spirkl.</li> </p>
 
 <blockquote>
   Journal publications
